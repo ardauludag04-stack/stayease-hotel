@@ -4,7 +4,7 @@ PHP ve MySQL ile geliştirilmiş, müşteri tarafı ve yönetim paneli olan bir 
 
 > Bu bir portföy çalışmasıdır. Otel adı, odalar ve fiyatlar örnektir. Arayüz İngilizcedir.
 
-**Canlı demo:** _(yayınlandıktan sonra buraya link eklenecek)_
+**Canlı demo:** _(https://stayease-hotel.infinityfreeapp.com/)_
 
 ![StayEase ekran görüntüsü](screenshot.png)
 
